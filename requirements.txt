@@ -1,0 +1,6 @@
+akshare
+streamlit
+pandas
+numpy
+
+
